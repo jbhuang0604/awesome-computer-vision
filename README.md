@@ -795,6 +795,7 @@ Non-uniform Deblurring
 * [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning)
 * [Cat Paper Collection](http://www.eecs.berkeley.edu/~junyanz/cat/cat_papers.html)
 * [Computer Vision News](http://www.rsipvision.com/computer-vision-news/)
+* [arxiv-preprints-research-mcp](https://github.com/theluckystrike/arxiv-preprints-research-mcp) - Zero-key MCP server for searching arXiv computer vision preprints and paper metadata.
 *
 ## Songs
 * [The Fundamental Matrix Song](http://danielwedge.com/fmatrix/)
