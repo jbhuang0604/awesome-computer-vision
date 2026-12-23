@@ -28,6 +28,7 @@ Please feel free to send me [pull requests](https://github.com/jbhuang0604/aweso
  - [Awesome Domain Adaptation](https://github.com/zhaoxin94/awesome-domain-adaptation)
  - [Awesome Object Detection](https://github.com/amusi/awesome-object-detection)
  - [Awesome 3D Machine Learning](https://github.com/timzhang642/3D-Machine-Learning)
+- [Awesome Diffusion Models in Medical Imaging](https://github.com/amirhossein-kz/Awesome-Diffusion-Models-in-Medical-Imaging) - A curated list of diffusion models for medical imaging, including image synthesis, segmentation, and reconstruction.
  - [Awesome Action Recognition](https://github.com/jinwchoi/awesome-action-recognition)
  - [Awesome Scene Understanding](https://github.com/bertjiazheng/awesome-scene-understanding)
  - [Awesome Adversarial Machine Learning](https://github.com/yenchenlin/awesome-adversarial-machine-learning)
